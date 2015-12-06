@@ -1,13 +1,13 @@
 **Fragment,Activity**
 
-* LoginFragment
-* SignUpFragment
+* LoginFragment.java
+* SignUpFragment.java
 
 ...
 
 **Layout**
-* fragment_login
-* fragment_sign_up
+* fragment_log_in.xml
+* fragment_sign_up.xml
 
 ...
 
