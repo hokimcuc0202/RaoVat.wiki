@@ -11,7 +11,7 @@
 
 ...
 
-**Java**
+**Id in Java file**
 * mBtnSignIn
 * mTvSignOut
 
