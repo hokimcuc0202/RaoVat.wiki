@@ -1,30 +1,38 @@
-## Naming
+**Fragment,Activity**
 
-**Fragment**
-+ LoginFragment
-+ SignUpFragment.
-+ mSignInBtn
-+ mSignOutTv
+* LoginFragment
+* SignUpFragment
 
 ...
 
 **Layout**
-+ login_fragment
-+ sign_up_fragment.
+* fragment_login
+* fragment_sign_up
 
-**id in xml file**
+...
 
-+ login_add_account_btn (Button)
-+ login_sign_out_tv (Textview)
-+ login_parent_ln (LinearLayout)
+**Java**
+* mBtnSignIn
+* mTvSignOut
 
-**string**
-+ common_network_error_msg
-+ common_no_input_email_msg
-+ login_sign_up_txt
-+ login_sign_up
+...
 
-**color**
-+ common_app_background_color
-+ login_background_color
-+ login_sign_up_btn_color
+**Id in xml file**
+* btn_login_add_account (Button)
+* tv_login_sign_out (Textview)
+* ln_login_parent (LinearLayout)
+
+...
+
+**string.xml**
+* common_network_error_msg
+* common_no_input_email_msg
+* login_sign_up_txt
+* login_sign_up
+
+...
+
+**color.xml**
+* common_app_background_color
+* login_background_color
+* login_sign_up_btn_color
